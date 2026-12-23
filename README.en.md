@@ -2,7 +2,7 @@
 
 **Record a meeting on your Mac, transcribe Thai and English, and click a word to hear it again.** · [ภาษาไทย](README.md)
 
-[**Download Echography 4.0.0 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.0.0-37/Echography-4.0.0.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.0.0-37) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
+[**Download Echography 4.1.0 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.0-38/Echography-4.1.0.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.0-38) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
 Requires **Apple silicon** and **macOS 14.2 or later**. Apple notarized both the app and the disk image.
 
@@ -10,7 +10,14 @@ Requires **Apple silicon** and **macOS 14.2 or later**. Apple notarized both the
 
 [Download the 30-second 3.1 demo with sound · Thai · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
-## New in 4.0
+## New in 4.1
+
+- Choose **Share** at the top right to export files, send a transcript to Apple Notes or choose an AI assistant. Advanced mode adds ChatGPT audio preparation. Private Memo only shows Export here.
+- **Copy, Edit and ⋯** stay beside the transcript tabs. Open ⋯ for timestamps, Cross-check and the Training Data folder.
+- With **Highlighter** (⌘L) on, choose **⋯ → Auto-scroll with playback** to change the former Follow setting. Turn it off to read ahead while highlighting continues.
+- Import audio from the sidebar or press ⌘I. Find **Keyboard Shortcuts** in the Help menu.
+
+## Playback and local transcription
 
 - Once you grant recording permissions, capture can start while live transcription waits for speech authorization.
 - Hover over playback controls to prepare a recording. **Settings → Transcription → Performance** lets you control this and keep Paxa ready for up to 90 seconds between jobs. Private Memo uses a separate session.

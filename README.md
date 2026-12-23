@@ -2,7 +2,7 @@
 
 **อัดประชุมบน Mac ถอดเสียงไทยปนอังกฤษ แล้วคลิกคำที่สงสัยเพื่อฟังซ้ำ** · [English](README.en.md)
 
-[**ดาวน์โหลด Echography 4.0.0 สำหรับ Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.0.0-37/Echography-4.0.0.dmg) · [ไฟล์ ZIP และรายละเอียดรุ่น](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.0.0-37) · [รุ่นล่าสุด](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
+[**ดาวน์โหลด Echography 4.1.0 สำหรับ Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.0-38/Echography-4.1.0.dmg) · [ไฟล์ ZIP และรายละเอียดรุ่น](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.0-38) · [รุ่นล่าสุด](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
 สำหรับ Mac ที่ใช้ **Apple silicon** และ **macOS 14.2 ขึ้นไป** แอปและไฟล์ DMG ผ่านการรับรองจาก Apple แล้ว
 
@@ -10,7 +10,14 @@
 
 [ดาวน์โหลดคลิปแนะนำรุ่น 3.1 พร้อมเสียง · 30 วินาที · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
-## มีอะไรใหม่ใน 4.0
+## มีอะไรใหม่ใน 4.1
+
+- เปิด **แชร์** ที่มุมขวาบนเพื่อส่งออกไฟล์ ส่งบทถอดเสียงไปยัง Apple Notes หรือเลือกผู้ช่วย AI ในโหมดขั้นสูงยังมีตัวเลือกเตรียมเสียงสำหรับ ChatGPT บันทึกส่วนตัวจะแสดงเฉพาะคำสั่งส่งออก
+- ข้างแท็บข้อความเหลือ **คัดลอก แก้ไข และ ⋯** ใช้เมนู ⋯ เพื่อแสดงเวลา เทียบผลถอดเสียง หรือเปิดโฟลเดอร์ข้อมูลฝึก
+- เมื่อเปิด **ไฮไลต์** (⌘L) เลือก **⋯ → เลื่อนข้อความตามเสียง** เพื่อเปลี่ยนค่า Follow เดิม ปิดได้เมื่อต้องการเลื่อนอ่านเองโดยยังเห็นคำที่กำลังเล่น
+- นำเข้าเสียงจากแถบซ้ายหรือกด ⌘I ดูปุ่มลัดได้ที่เมนู Help
+
+## การเล่นเสียงและการถอดเสียงในเครื่อง
 
 - เมื่ออนุญาตให้อัดเสียงแล้ว แอปเริ่มอัดได้ขณะรอสิทธิ์ถอดเสียงสด
 - เลื่อนเมาส์ไปที่แถบเล่นเสียงเพื่อเตรียมไฟล์ก่อนกด Play ปรับได้ที่ **ตั้งค่า → การถอดเสียง → ประสิทธิภาพ** ที่นี่เลือกให้ Paxa พร้อมถอดไฟล์ถัดไปได้นานสูงสุด 90 วินาที ระบบแยกเซสชันของ Private Memo เสมอ
