@@ -1,0 +1,54 @@
+name: Verify published release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.repository == 'natluenthaisong/Echography-Releases' && github.event.repository.private == false
+    runs-on: macos-15
+    timeout-minutes: 10
+    steps:
+      - name: Check public downloads, signing identity and notarization
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ github.event.release.id }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)-([0-9]+)$ ]] || { echo "Unexpected release tag"; exit 1; }
+          version="${BASH_REMATCH[1]}"
+          build="${BASH_REMATCH[2]}"
+          gh api "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID" > release.json
+          jq -e --arg tag "$TAG" '.tag_name == $tag and .draft == false' release.json
+
+          base="Echography-$version"
+          for file in "$base.dmg" "$base.zip"; do
+            echo "Checking $file"
+            digest=$(jq -er --arg file "$file" '.assets[] | select(.name == $file and .state == "uploaded") | .digest' release.json)
+            curl -fsSL --proto '=https' --retry 3 --max-time 120 \
+              "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$file" -o "$file"
+            test "$digest" = "sha256:$(shasum -a 256 "$file" | awk '{print $1}')"
+          done
+
+          codesign --verify --strict "$base.dmg"
+          xcrun stapler validate "$base.dmg"
+          ditto -x -k "$base.zip" unpacked
+          mkdir mounted
+          hdiutil attach -readonly -nobrowse -noautoopen -mountpoint "$PWD/mounted" "$base.dmg"
+          trap 'hdiutil detach "$PWD/mounted"' EXIT
+          for app in unpacked/Echography.app mounted/Echography.app; do
+            echo "Checking $app"
+            codesign --verify --deep --strict -R='anchor apple generic and certificate leaf[subject.OU] = "J5547V7G5N" and identifier "com.echography.app"' "$app"
+            xcrun stapler validate "$app"
+            info="$app/Contents/Info.plist"
+            test "$(plutil -extract CFBundleShortVersionString raw "$info")" = "$version"
+            test "$(plutil -extract CFBundleVersion raw "$info")" = "$build"
+          done
+          cmp unpacked/Echography.app/Contents/MacOS/Echography mounted/Echography.app/Contents/MacOS/Echography
+          echo "Verified $TAG"
