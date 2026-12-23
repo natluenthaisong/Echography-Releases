@@ -1,0 +1,53 @@
+name: Windows Store release validation
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  store:
+    if: github.repository == 'natluenthaisong/Echography-Releases' && github.event.repository.private == false && github.ref == 'refs/heads/main' && github.actor == github.repository_owner
+    runs-on: windows-2025
+    timeout-minutes: 18
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Get and verify the unpublished Windows Store release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $release = gh api "repos/$env:GITHUB_REPOSITORY/releases/494390852" | ConvertFrom-Json
+          if (!$release.draft -or $release.tag_name -ne 'windows-store-1.0.0.0-rc1') { throw 'Expected a release draft' }
+          function Get-VerifiedFile($name, $output, $sha) {
+            $asset = $release.assets | Where-Object name -eq $name
+            if ($asset.state -ne 'uploaded' -or $asset.digest -ne "sha256:$sha") { throw "Unexpected release asset $name" }
+            gh api -H 'Accept: application/octet-stream' "repos/$env:GITHUB_REPOSITORY/releases/assets/$($asset.id)" > $output
+            if ($LASTEXITCODE -or (Get-FileHash $output).Hash -ne $sha) { throw "Download mismatch for $name" }
+          }
+          Get-VerifiedFile 'Echography-1.0.0.0-x64-store-candidate-unsigned.msix' 'candidate.zip' '8ee29fae19c11c1fae6783f3d967b7a4316bda81f79c77e0375ed830d3645b3f'
+          Get-VerifiedFile 'window-1.zip' 'review.zip' '14c70f03156f8a7b1f82dfce73c7edaaaa3031d096eafd7937a138f0495a688a'
+          Expand-Archive candidate.zip -DestinationPath .
+          Expand-Archive review.zip -DestinationPath .
+          New-Item -ItemType Directory results
+      - name: Inspect Windows environment and test the real WPF window
+        timeout-minutes: 3
+        run: |
+          [Environment]::OSVersion.Version
+          Get-CimInstance Win32_SoundDevice | Select-Object Name,Status
+          Get-Service AudioSrv | Select-Object Status
+          Copy-Item kit/StoreReview.* App/
+          Copy-Item kit/Echography.dll,kit/Echography.exe App/ -Force
+          Get-FileHash App/Echography.dll | Select-Object -ExpandProperty Hash
+          Push-Location App
+          ./StoreReview.exe
+          if ($LASTEXITCODE) { throw 'Window test failed' }
+          Pop-Location
+      - name: Save test captures to the unpublished draft
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if (Test-Path 'results/*.png') {
+            $output = "captures-$env:GITHUB_RUN_ID.zip"
+            Compress-Archive -Path results/*.png -DestinationPath $output
+            gh release upload windows-store-1.0.0.0-rc1 $output --repo $env:GITHUB_REPOSITORY
+          }
