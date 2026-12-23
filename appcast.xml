@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Echography</title>
         <item>
-            <title>2.3.0</title>
-            <pubDate>Wed, 23 Dec 2026 08:38:29 +0700</pubDate>
-            <sparkle:version>23</sparkle:version>
-            <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+            <title>2.4.0</title>
+            <pubDate>Wed, 23 Dec 2026 09:05:29 +0700</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/natluenthaisong/Echography-Releases/releases/download/v2.3.0-23/Echography-2.3.0.dmg" length="58740213" type="application/octet-stream" sparkle:edSignature="3pp/3MdawWd5RriaDmwY7kXVm5YIqlhixOoddl8bwQozGGiXhIRUFYYd98utd38JTytRLBohesP/PIC+6x2TDQ=="></enclosure>
+            <enclosure url="https://github.com/natluenthaisong/Echography-Releases/releases/download/v2.4.0-24/Echography-2.4.0.dmg" length="58816022" type="application/octet-stream" sparkle:edSignature="Vhn30Meq8wjraG7mHkxOGmnFWb2hltaSygr/0JPOejmXFYYHkuznJhnD1d7N3/QtKxaCrGl73L2UhLGQ18VwAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6kDOxVI9ITkZTvyTCT2hZP6sSxlprKXBJ5aWm5JOm6Q5ZJiGsNebXA4V1mVlRAAjFR9LnMpTbt7g/dJg4vQUBQ==
+edSignature: i7nB29EW4l4alts0koGinKoAdQHjrD9RtONOJcIJtHzsrGvGkYLbQl1HI+2962v+NuhVzXgpgxewsxEZMbZtBQ==
 length: 1147
 -->
