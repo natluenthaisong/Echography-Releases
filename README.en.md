@@ -38,6 +38,18 @@ Switch from the toolbar or **View → Interface mode**.
 
 For local processing, leave automatic Codex review off and use an on-device transcription engine. Optional Codex review sends transcript text to OpenAI. Selecting OpenAI API transcription uploads audio.
 
+For offline summaries, choose **Local extractive** in **Settings → Summary & Translation**. It selects key sentences from the transcript. **Auto** can send text to a configured cloud provider if local summarization fails.
+
+## Useful shortcuts
+
+| During the meeting | Default shortcut |
+| --- | --- |
+| Start, pause or resume | ⌃⌥⌘R |
+| Bookmark a moment | ⌃⌥⌘B |
+| Stop and save | ⌃⌥⌘S |
+
+These shortcuts work across apps while Echography is running. Change them in **Settings → Shortcuts**. After the meeting, press ⇧⌘F in Echography to search across recordings.
+
 ## Install and update
 
 1. Open the DMG, drag **Echography** into **Applications**, then launch it from that folder.
