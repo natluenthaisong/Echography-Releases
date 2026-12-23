@@ -2,20 +2,27 @@
 
 **Record a meeting on your Mac, transcribe Thai and English, and click a word to hear it again.** · [ภาษาไทย](README.md)
 
-[**Download Echography 3.1.0 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v3.1.0-32/Echography-3.1.0.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v3.1.0-32) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
+[**Download Echography 4.0.0 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.0.0-37/Echography-4.0.0.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.0.0-37) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
 Requires **Apple silicon** and **macOS 14.2 or later**. Apple notarized both the app and the disk image.
 
 [![Echography 3.1 records in Mini, replays Project Blue with Highlighter and compares three transcripts](media/demo-3.1.gif)](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
-[Download the 30-second demo with sound · Thai · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
+[Download the 30-second 3.1 demo with sound · Thai · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
+
+## New in 4.0
+
+- Once you grant recording permissions, capture can start while live transcription waits for speech authorization.
+- Hover over playback controls to prepare a recording. **Settings → Transcription → Performance** lets you control this and keep Paxa ready for up to 90 seconds between jobs. Private Memo uses a separate session.
+- Add a Thai name to your dictionary before transcription. When consecutive Paxa tokens spell that name, one click can replay the whole name.
+- Cross-check accounts for word order and repeated words. Rust handles audio analysis and word differences while Swift manages the Mac interface and recording.
 
 ## Did they say Project Blue or Project Glue?
 
 In this sample meeting, two models hear **Blue** and one hears **Glue**. Listen to the original passage before deciding which spelling to keep.
 
 1. **Record both sides.** Choose **Mic + System** to keep your microphone and Mac audio on separate tracks. Toggle **Live Transcript** during recording. **Stop & Save** transcribes the entire recording, even when the preview was off.
-2. **Replay a word.** Turn on **Highlighter** with ⌘L. Click a timed word to listen or correct it. You can save a recurring name in your local dictionary. Paxa word times are approximate.
+2. **Replay a word.** Turn on **Highlighter** with ⌘L. Click a timed word to listen or correct it. You can save a recurring name in your local dictionary. New Paxa transcripts retain available word times. A ≈ marks estimated times.
 3. **Compare the same passage.** Open **Transcript Actions → Cross-check**, choose your models and select **Differences only**. Click a timestamp to listen, then choose and edit a reading before saving.
 
 Saving corrections keeps the previous transcript in History and clears generated text and the meeting checklist. If a comparison is read-only, transcribe again with Paxa to get editable timed passages.
