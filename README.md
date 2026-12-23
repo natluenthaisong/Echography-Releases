@@ -1,11 +1,45 @@
-# Echography Releases
+# Echography
 
-Public downloads and the signed update feed for Echography, a native macOS recording and transcription app.
+**อัดประชุมบน Mac ถอดเสียงไทยปนอังกฤษ แล้วคลิกคำที่สงสัยเพื่อฟังซ้ำ** · [English](README.en.md)
 
-Requires an Apple silicon Mac running macOS 14.2 or later.
+[**ดาวน์โหลด Echography 3.1.0 สำหรับ Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v3.1.0-32/Echography-3.1.0.dmg) · [ไฟล์ ZIP และรายละเอียดรุ่น](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v3.1.0-32) · [รุ่นล่าสุด](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
-[Download the latest version of Echography](https://github.com/natluenthaisong/Echography-Releases/releases/latest). This repository contains no application source code, recordings, transcripts, or signing keys.
+สำหรับ Mac ที่ใช้ **Apple silicon** และ **macOS 14.2 ขึ้นไป** แอปและไฟล์ DMG ผ่านการรับรองจาก Apple แล้ว
 
-Starting with version 1.3.0, Echography can check for updates from the application menu and automatically download signed updates for installation when you quit. Preferences are in Settings → Updates.
+[![ตัวอย่าง Echography 3.1 ตั้งแต่อัดเสียงใน Mini คลิกฟังคำว่า Project Blue จนถึงเทียบผลถอดเสียง 3 โมเดล](media/demo-3.1.gif)](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
-Versions 1.2.1 and earlier require one manual installation of a newer release to gain automatic updates.
+[ดาวน์โหลดคลิปแนะนำพร้อมเสียง · 30 วินาที · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
+
+## ในที่ประชุมเขาพูดว่า Project Blue หรือ Project Glue?
+
+ในคลิปตัวอย่าง โมเดลสองตัวถอดได้ว่า **Blue** แต่อีกตัวได้ว่า **Glue** ลองฟังคำนี้จากเสียงต้นฉบับก่อนเลือกข้อความที่จะเก็บ
+
+1. **อัดทั้งสองฝั่ง** เลือก **ไมค์ + ระบบ** เพื่อเก็บเสียงคุณและเสียงจาก Mac แยกแทร็ก เปิดหรือปิด **ถอดเสียงสด** ระหว่างอัดได้ เมื่อกด **หยุดและบันทึก** แอปจะถอดเสียงทั้งไฟล์
+2. **ฟังเฉพาะคำ** เปิด **ไฮไลต์ (Highlighter)** ด้วย ⌘L แล้วคลิกคำที่มีเวลาเพื่อฟังหรือแก้ไข ถ้าเป็นชื่อที่ใช้บ่อย เลือกจำตัวสะกดในพจนานุกรมได้ เวลารายคำของ Paxa เป็นค่าประมาณ
+3. **ตรวจช่วงที่ต่างกัน** เปิด **เครื่องมือข้อความ → เทียบผลถอดเสียง** เลือกโมเดล แล้วเปิด **เฉพาะช่วงที่ต่างกัน** กดเวลาของช่วงนั้นเพื่อฟัง เลือกข้อความและแก้ก่อนบันทึกได้
+
+การบันทึกคำแก้จะเก็บบทถอดเสียงเดิมในประวัติ และล้างข้อความที่สร้างจากบทเดิมรวมถึงรายการงานประชุม หากแก้ผลเทียบไม่ได้ ให้ถอดเสียงใหม่ด้วย Paxa เพื่อสร้างช่วงเวลาที่แก้ไขได้
+
+## เลือกหน้าต่างให้เหมาะกับงาน
+
+สลับได้จากแถบเครื่องมือหรือ **View → Interface mode**
+
+| โหมด | เหมาะกับ |
+| --- | --- |
+| **Mini · ย่อ** | อัดเสียงระหว่างประชุม ดูเวลา พัก และปักหมุดในแผงลอย |
+| **Simple · เรียบง่าย** | ฟังย้อนหลัง อ่านบทถอดเสียง และดูสรุป |
+| **Advanced · ขั้นสูง** | จัดรูปแบบ แปลเป็นไทย และเลือกค่าบันทึกที่ตั้งไว้ |
+
+**ปิดแผง Mini แล้วการอัดยังดำเนินต่อ** กด **หยุดและบันทึก** เพื่อจบการอัด
+
+## ใช้งานแบบออฟไลน์
+
+**Paxa** ติดมากับแอป เลือกใช้ถอดไฟล์ภาษาไทยและอังกฤษได้ทันทีโดยไม่ต้องสมัครบัญชีหรือใส่ API key หากต้องการเทียบผล ให้เพิ่ม **Typhoon Edge** จากหน้าตรวจเทียบ (ดาวน์โหลดครั้งแรกประมาณ 133 MB) หรือติดตั้ง **Whisper** ในการตั้งค่า เมื่อติดตั้งครบแล้วจะเทียบทั้งสามโมเดลบน Mac ได้โดยไม่ต้องต่ออินเทอร์เน็ต
+
+หากต้องการเก็บงานไว้ในเครื่อง ให้ปิดการตรวจทานอัตโนมัติด้วย Codex และใช้ตัวถอดเสียงในเครื่อง การเปิดตรวจทานด้วย Codex จะส่งข้อความไปยัง OpenAI ส่วนการเลือกถอดเสียงผ่าน OpenAI API จะอัปโหลดเสียง
+
+## ติดตั้งและอัปเดต
+
+1. เปิดไฟล์ DMG แล้วลาก **Echography** ไปที่ **Applications** จากนั้นเปิดแอปจากโฟลเดอร์นั้น
+2. อนุญาตให้ใช้ไมโครโฟนหรือบันทึกเสียงระบบตามแหล่งเสียงที่เลือก ลองอัดสั้น ๆ แล้วเช็กระดับเสียงทั้งสองฝั่งก่อนประชุม
+3. หากมีแอปอยู่แล้ว เลือก **Echography → ตรวจหารุ่นใหม่…** ตั้งค่าอัปเดตอัตโนมัติได้ที่ **Settings → Updates** รุ่น 1.2.1 และเก่ากว่าต้องติดตั้งด้วยตนเองอีกครั้งเพื่อเริ่มใช้งานระบบอัปเดต
