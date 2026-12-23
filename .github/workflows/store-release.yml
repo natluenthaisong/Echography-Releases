@@ -24,7 +24,7 @@ jobs:
             if ($LASTEXITCODE -or (Get-FileHash $output).Hash -ne $sha) { throw "Download mismatch for $name" }
           }
           Get-VerifiedFile 'Echography-1.0.0.0-x64-store-candidate-unsigned.msix' 'candidate.zip' '8ee29fae19c11c1fae6783f3d967b7a4316bda81f79c77e0375ed830d3645b3f'
-          Get-VerifiedFile 'window-1.zip' 'review.zip' '14c70f03156f8a7b1f82dfce73c7edaaaa3031d096eafd7937a138f0495a688a'
+          Get-VerifiedFile 'window-2.zip' 'review.zip' 'e6932ef9cc9e6bb8f0a00842fa5305c82e87cf6647aa0672153946af7d87f259'
           Expand-Archive candidate.zip -DestinationPath .
           Expand-Archive review.zip -DestinationPath .
           New-Item -ItemType Directory results
