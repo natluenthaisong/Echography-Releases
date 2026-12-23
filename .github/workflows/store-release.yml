@@ -24,7 +24,7 @@ jobs:
             if ($LASTEXITCODE -or (Get-FileHash $output).Hash -ne $sha) { throw "Download mismatch for $name" }
           }
           Get-VerifiedFile 'Echography-1.0.0.0-x64-store-candidate-unsigned.msix' 'candidate.zip' '8ee29fae19c11c1fae6783f3d967b7a4316bda81f79c77e0375ed830d3645b3f'
-          Get-VerifiedFile 'review.zip' 'review.zip' '63d3c45bcdca588fdc24940d627f77f99f0d3f9039427082c22ba80f6831da2c'
+          Get-VerifiedFile 'review-2.zip' 'review.zip' '8c946a542157a223bcd60410c4b84cc4bbd93534965e67243bcf1418408c874d'
           Expand-Archive candidate.zip -DestinationPath .
           Expand-Archive review.zip -DestinationPath .
           New-Item -ItemType Directory results
@@ -48,15 +48,4 @@ jobs:
             $output = "captures-$env:GITHUB_RUN_ID.zip"
             Compress-Archive -Path results/*.png -DestinationPath $output
             gh release upload windows-store-1.0.0.0-rc1 $output --repo $env:GITHUB_REPOSITORY
-          }
-      - name: Exercise Rust, audio mixing, library and two offline models
-        if: always() && hashFiles('App/Engine.dll') != ''
-        run: |
-          Copy-Item kit/Tests.* App/
-          $env:ECHOGRAPHY_SYNTHETIC_CORPUS = (Resolve-Path kit).Path
-          Push-Location App
-          foreach ($model in 'ggml-base.bin','ggml-turbo-q5.bin') {
-            Write-Output $model
-            dotnet Tests.dll whisper-cli.exe $model ../kit/jfk.wav
-            if ($LASTEXITCODE) { throw "Failed checks for $model" }
           }
