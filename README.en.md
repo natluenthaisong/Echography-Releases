@@ -2,13 +2,17 @@
 
 **Record a meeting on your Mac, transcribe Thai and English, and click a word to hear it again.** · [ภาษาไทย](README.md)
 
-[**Download Echography 4.1.0 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.0-38/Echography-4.1.0.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.0-38) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
+[**Download Echography 4.1.1 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.1-39/Echography-4.1.1.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.1-39) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
 Requires **Apple silicon** and **macOS 14.2 or later**. Apple notarized both the app and the disk image.
 
 [![Echography 3.1 records in Mini, replays Project Blue with Highlighter and compares three transcripts](media/demo-3.1.gif)](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
 [Download the 30-second 3.1 demo with sound · Thai · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
+
+## New in 4.1.1
+
+When you summarize a long meeting, Echography prepares the transcript and checks supporting passages in the background. You can keep reading or press **Cancel** while you wait. The reader groups rapid updates so the summary appears more smoothly as the model responds.
 
 ## New in 4.1
 

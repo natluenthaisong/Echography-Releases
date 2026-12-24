@@ -2,13 +2,17 @@
 
 **อัดประชุมบน Mac ถอดเสียงไทยปนอังกฤษ แล้วคลิกคำที่สงสัยเพื่อฟังซ้ำ** · [English](README.en.md)
 
-[**ดาวน์โหลด Echography 4.1.0 สำหรับ Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.0-38/Echography-4.1.0.dmg) · [ไฟล์ ZIP และรายละเอียดรุ่น](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.0-38) · [รุ่นล่าสุด](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
+[**ดาวน์โหลด Echography 4.1.1 สำหรับ Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.1-39/Echography-4.1.1.dmg) · [ไฟล์ ZIP และรายละเอียดรุ่น](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.1-39) · [รุ่นล่าสุด](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
 สำหรับ Mac ที่ใช้ **Apple silicon** และ **macOS 14.2 ขึ้นไป** แอปและไฟล์ DMG ผ่านการรับรองจาก Apple แล้ว
 
 [![ตัวอย่าง Echography 3.1 ตั้งแต่อัดเสียงใน Mini คลิกฟังคำว่า Project Blue จนถึงเทียบผลถอดเสียง 3 โมเดล](media/demo-3.1.gif)](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
 [ดาวน์โหลดคลิปแนะนำรุ่น 3.1 พร้อมเสียง · 30 วินาที · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
+
+## มีอะไรใหม่ใน 4.1.1
+
+สรุปการประชุมยาว ๆ ได้ลื่นขึ้น แอปเตรียมบทถอดเสียงและตรวจสอบข้อความอ้างอิงในเบื้องหลัง ระหว่างรอคุณยังเลื่อนอ่านหรือกด **ยกเลิก** ได้ เมื่อโมเดลเริ่มตอบ แอปจะทยอยแสดงข้อความโดยลดการวาดหน้าจอซ้ำ
 
 ## มีอะไรใหม่ใน 4.1
 
