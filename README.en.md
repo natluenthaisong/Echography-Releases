@@ -2,13 +2,19 @@
 
 **Record a meeting on your Mac, transcribe Thai and English, and click a word to hear it again.** · [ภาษาไทย](README.md)
 
-[**Download Echography 4.1.1 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.1.1-39/Echography-4.1.1.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.1.1-39) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
+[**Download Echography 4.2.0 for Mac (.dmg)**](https://github.com/natluenthaisong/Echography-Releases/releases/download/v4.2.0-40/Echography-4.2.0.dmg) · [ZIP and release notes](https://github.com/natluenthaisong/Echography-Releases/releases/tag/v4.2.0-40) · [Latest release](https://github.com/natluenthaisong/Echography-Releases/releases/latest)
 
 Requires **Apple silicon** and **macOS 14.2 or later**. Apple notarized both the app and the disk image.
 
 [![Echography 3.1 records in Mini, replays Project Blue with Highlighter and compares three transcripts](media/demo-3.1.gif)](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
 
 [Download the 30-second 3.1 demo with sound · Thai · MP4](https://raw.githubusercontent.com/natluenthaisong/Echography-Releases/main/media/Echography-3.1-TH.mp4)
+
+## New in 4.2.0
+
+**Stop & Save** saves your audio before asking what to do next. **Transcribe Now** covers the whole recording, even when Live Transcript was off. **Keep Audio Only** discards the preview and skips Codex review. You can transcribe later from the library.
+
+On macOS 26 and later, the recording controls use Liquid Glass. The source selector, options and Record button share one height. In narrow windows, the options move down a row so Record stays beside the source selector.
 
 ## New in 4.1.1
 
@@ -32,7 +38,7 @@ When you summarize a long meeting, Echography prepares the transcript and checks
 
 In this sample meeting, two models hear **Blue** and one hears **Glue**. Listen to the original passage before deciding which spelling to keep.
 
-1. **Record both sides.** Choose **Mic + System** to keep your microphone and Mac audio on separate tracks. Toggle **Live Transcript** during recording. **Stop & Save** transcribes the entire recording, even when the preview was off.
+1. **Record both sides.** Choose **Mic + System** to keep your microphone and Mac audio on separate tracks. Toggle **Live Transcript** during recording. Choose **Stop & Save → Transcribe Now** to transcribe the whole recording.
 2. **Replay a word.** Turn on **Highlighter** with ⌘L. Click a timed word to listen or correct it. You can save a recurring name in your local dictionary. New Paxa transcripts retain available word times. A ≈ marks estimated times.
 3. **Compare the same passage.** Open **Transcript Actions → Cross-check**, choose your models and select **Differences only**. Click a timestamp to listen, then choose and edit a reading before saving.
 
